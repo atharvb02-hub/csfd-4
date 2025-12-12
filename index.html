@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 2 - CSS Styling</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <h1>My Portfolio</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="about" class="content-section">
+        <h2 style="text-align: center;">About Me</h2>
+        <img src = https://img.freepik.com/premium-vector/profile-picture-african-american-person-flat-cartoon-style-minimalist-style_1099486-6.jpg alt="Profile Picture" width="150">
+        <p style="text-align: center;">Hello! My name is Atharv Bisht. I'm a Web Development student learning how to use CSS. I enjoy creating clean, user-friendly websites.</p>
+    </section>
+
+    <hr>
+
+    <section id="skills" class="content-section">
+        <h2 style="text-align: center;">Technical Skills</h2>
+        <table border="1" cellpadding="50">
+            <tr>
+                <th>Skill</th>
+                <th>Proficiency</th>
+                <th>Tools Used</th>
+            </tr>
+            <tr>
+                <td>HTML</td>
+                <td>Certifications</td>
+                <td>VS Code</td>
+            </tr>
+            <tr>
+                <td>CSS</td>
+                <td>Intermediate</td>
+                <td>Chrome DevTools</td>
+            </tr>
+            <tr>
+                <td>JavaScript</td>
+                <td>Beginner</td>
+                <td>Node.js</td>
+            </tr>
+        </table>
+    </section>
+
+    <hr>
+      
+    <section style="text-align: center;" id="projects" class="content-section">
+      <h style="text-align: center;">Project</h> 
+      <style>
+        h {
+            color: blue;
+            font-style: italic;
+            font-size: 60px;
+        }
+      </style>
+        <h2>Project 1</h2>
+        <p style="text-align: center;"> We are working on a project:</p>
+        <h2>Project 2</h2>
+        <p style="text-align: center;"> We are working on a project:</p>
+    </section>
+
+    <hr>
+
+    <section id="contact" class="content-section">
+        <h2 style="text-align: center;">Contact Me</h2>
+        <form style="text-align: center;">
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name" placeholder="Your name" required><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required><br><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" placeholder="Type your message here..." required></textarea><br><br>
+
+                <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <button id="back-to-top">↑ Back to Top</button>
+
+    <footer>
+        <p>&copy; 2025 My second Portfolio</p>
+    </footer>
+    
+</body>
+</html>
